@@ -163,7 +163,6 @@ a {
     display: none;
   }
 }
-
 /* Cards */
 .card {
   background-color: #232323;
@@ -173,26 +172,21 @@ a {
   margin-left: 1.5rem;
   margin-top: 1rem;
 }
-
 .cards-container {
   display: flex;
   flex-wrap: wrap;
 }
-
 .card-img {
   width: 100%;
   border-radius: 0.5rem;
 }
-
 .card-title {
   font-weight: 600;
 }
-
 .card-info {
   font-size: 0.85rem;
   opacity: 0.5;
 }
-
 /* Footer */
 .footer {
   height: 300px;
@@ -200,14 +194,12 @@ a {
   align-items: center;
   justify-content: center;
 }
-
 .line {
   width: 90%;
   height: 50%;
   border-top: 1px solid white;
   opacity: 0.4;
 }
-
 /* /* Music Player */
 .MusicPlayer {
   position: fixed;
@@ -221,14 +213,12 @@ a {
   padding: 0 1.5rem;
   box-sizing: border-box;
 }
-
 /* Left Section */
 .player-left {
   display: flex;
   align-items: center;
   width: 25%;
 }
-
 .music-photo {
   width: 56px;
   height: 56px;
@@ -236,42 +226,35 @@ a {
   margin-right: 12px;
   object-fit: cover;
 }
-
 .text-title {
   display: flex;
   flex-direction: column;
   justify-content: center;
   line-height: 1.2;
 }
-
 .song-name {
   font-size: 0.9rem;
   color: #fff;
   margin: 0;
 }
-
 .artist-name {
   font-size: 0.75rem;
   opacity: 0.7;
   margin: 0;
 }
-
 .icons-right {
   display: flex;
   align-items: center;
   gap: 15px;
   margin-left: 15px;
 }
-
 .icons-right i {
   color: #b3b3b3;
   cursor: pointer;
 }
-
 .icons-right i:hover {
   color: #fff;
 }
-
 /* Center Section */
 .player-center {
   display: flex;
@@ -280,7 +263,6 @@ a {
   justify-content: center;
   width: 50%;
 }
-
 .music-controls {
   display: flex;
   align-items: center;
@@ -288,24 +270,20 @@ a {
   gap: 18px;
   margin-bottom: 6px;
 }
-
 .music-controls img {
   width: 18px;
   height: 18px;
   opacity: 0.7;
   cursor: pointer;
 }
-
 .music-controls img:hover {
   opacity: 1;
 }
-
 .play-icon {
   width: 28px;
   height: 28px;
   opacity: 1;
 }
-
 /* Progress bar */
 .range {
   display: flex;
@@ -313,12 +291,10 @@ a {
   gap: 10px;
   width: 80%;
 }
-
 .range span {
   font-size: 0.75rem;
   color: #b3b3b3;
 }
-
 .progress-bar {
   flex: 1;
   appearance: none;
@@ -327,13 +303,11 @@ a {
   border-radius: 2px;
   cursor: pointer;
 }
-
 .progress-bar::-webkit-slider-runnable-track {
   background-color: #4d4d4d;
   height: 4px;
   border-radius: 2px;
 }
-
 .progress-bar::-webkit-slider-thumb {
   appearance: none;
   height: 12px;
@@ -342,7 +316,6 @@ a {
   border-radius: 50%;
   margin-top: -4px;
 }
-
 /* Right Section */
 .player-right {
   display: flex;
@@ -351,16 +324,13 @@ a {
   gap: 15px;
   width: 25%;
 }
-
 .player-right i {
   color: #b3b3b3;
   cursor: pointer;
 }
-
 .player-right i:hover {
   color: #fff;
 }
-
 .volume-bar {
   width: 80px;
   appearance: none;
@@ -368,7 +338,6 @@ a {
   background-color: #4d4d4d;
   border-radius: 2px;
 }
-
 .volume-bar::-webkit-slider-thumb {
   appearance: none;
   height: 10px;
